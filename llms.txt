@@ -1,0 +1,9 @@
+# /The Noir/
+
+Canonical Origin: https://haseeb-demo.github.io/the-noir
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/the-noir/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/the-noir/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/the-noir/robots.txt): Crawler rules and permissions.
